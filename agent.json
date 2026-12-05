@@ -113,7 +113,7 @@
       "name": "Indaba",
       "product_line": "APSW Labs",
       "package": "indaba",
-      "latest_version": "0.1.0-alpha.5",
+      "latest_version": "0.4.0-alpha.0",
       "status": "preview; API not stable below 1.0",
       "description": "Deterministic orchestration, debate and observability engine for AI agents: gated workflow DAGs, multi-agent cross-examination to consensus, git-worktree isolation, OpenTelemetry GenAI traces with token and cost accounting.",
       "license": "MIT",
@@ -121,9 +121,11 @@
       "runners": [
         "claude-code",
         "codex",
-        "gemini",
         "cursor",
         "antigravity",
+        "opencode",
+        "acp",
+        "openclaw",
         "openrouter",
         "shell"
       ],

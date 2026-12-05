@@ -26,8 +26,8 @@ Scaled partner delivery:
 
 ### Indaba (@indaba/engine)
 - Tagline: "Let your agents argue. Ship what they agree on."
-- Version 0.1.0-alpha.5 (npm dist-tag `next`), preview; the API is not stable below 1.0. TypeScript, Node 22+. Try: `npx indaba@next validate workflow.ai.yml`
-- A declared graph of steps behind exit-code guards; multi-agent council consensus with a human arbiter fallback; runs Claude Code, Codex, Gemini, Cursor or Antigravity in disposable git worktrees; OpenTelemetry GenAI traces where tokens and cost come from the provider or are marked unknown, never invented.
+- Version 0.4.0-alpha.0 (npm dist-tags `next` and `latest`), preview; the API is not stable below 1.0. TypeScript, Node 22+. Try: `npx indaba@next validate workflow.ai.yml`
+- A declared graph of steps behind exit-code guards; multi-agent council consensus with a human arbiter fallback; runs Claude Code, Codex, Cursor, Antigravity, OpenCode, any ACP agent (Gemini CLI included), OpenClaw or a model over OpenRouter, in disposable git worktrees; a terminal dashboard and a local web view (`indaba ui`); OpenTelemetry GenAI traces where tokens and cost come from the provider or are marked unknown, never invented.
 - Documentation: https://yaotzin1.github.io/indaba/
 - Source: https://github.com/yaotzin1/indaba
 
