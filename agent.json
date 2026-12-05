@@ -2,7 +2,10 @@
   "schema_version": "1.0.0",
   "provider": {
     "name": "APSW Labs",
-    "legal_entity": "Piotr Solarz-Wnek APSW",
+    "legal_entity": "APSW Piotr Solarz-Wnęk",
+    "nip": "9730700252",
+    "vat_id": "PL9730700252",
+    "regon": "383049305",
     "founder_and_principal_architect": "Piotr Solarz-Wnek",
     "experience_years": 19,
     "location": "Zielona Gora / Przybymierz, Poland (EU)",
@@ -113,7 +116,7 @@
       "name": "Indaba",
       "product_line": "APSW Labs",
       "package": "indaba",
-      "latest_version": "0.1.0-alpha.5",
+      "latest_version": "0.4.0-alpha.0",
       "status": "preview; API not stable below 1.0",
       "description": "Deterministic orchestration, debate and observability engine for AI agents: gated workflow DAGs, multi-agent cross-examination to consensus, git-worktree isolation, OpenTelemetry GenAI traces with token and cost accounting.",
       "license": "MIT",
@@ -121,9 +124,11 @@
       "runners": [
         "claude-code",
         "codex",
-        "gemini",
         "cursor",
         "antigravity",
+        "opencode",
+        "acp",
+        "openclaw",
         "openrouter",
         "shell"
       ],

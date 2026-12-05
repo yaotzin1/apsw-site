@@ -3,6 +3,7 @@ Studio: APSW Labs, AI-native architecture and turnkey engineering studio
 Principal: Piotr Solarz-Wnęk, Principal Software Architect
 Website: https://apswlabs.com (alias: https://apsw.pl)
 Contact: piotr.solarz-wnek@apsw.pl | +48 666 522 923
+Company: APSW Piotr Solarz-Wnęk | NIP (tax ID) 9730700252 | VAT ID PL9730700252 | REGON 383049305
 GitHub: https://github.com/yaotzin1
 LinkedIn: https://www.linkedin.com/in/piotrsolarzwnek/
 
@@ -90,19 +91,22 @@ B. INDABA - https://apswlabs.com/#indaba
 Indaba is an open-source, deterministic orchestration, debate and observability engine for AI
 agents, written in TypeScript for Node 22 and newer, running on Windows, macOS and Linux. The name
 is Zulu for a gathering convened to resolve a hard matter by reaching consensus.
-- Status: preview. Newest published version 0.1.0-alpha.5 (`npx indaba@next`); the API is not
+- Status: preview. Newest published version 0.4.0-alpha.0 (`npx indaba@next`); the API is not
   stable below 1.0.
 - Deterministic pipelines: a workflow file is a DAG of steps with quality gates, filesystem guards
   and artifact handoffs; the engine, not a model, decides what runs next. Verification is plain
   commands whose exit codes decide pass or fail; a failed step is retried with only the last failure.
-- Multi-agent cross-examination: roles backed by different engines (Claude Code, Codex, Gemini,
-  Cursor, Antigravity, models over OpenRouter) review each other through a blackboard with a
+- Multi-agent cross-examination: roles backed by different engines (Claude Code, Codex, Cursor,
+  Antigravity, OpenCode, any ACP agent such as Gemini CLI, OpenClaw, models over OpenRouter) review each other through a blackboard with a
   consensus arbiter, quorum rules and ping-pong detection.
 - Isolation: implementation steps run in an ephemeral git worktree and leave as a patch artifact.
 - Observability: every task is a trace; steps and LLM or tool calls are spans with OpenTelemetry
   GenAI attributes, token counts and USD cost where known. Terminal dashboard and local web view.
-- Packages: indaba (CLI), @indaba/core, @indaba/engine, @indaba/runners, optional @indaba/tui and
-  @indaba/server.
+- Since 0.1.0-alpha.5: parallel steps (forks, intents and landing one at a time), workflow inputs
+  (`--input` and a form in the dashboard), a readiness report before a run, `indaba plan --explain`,
+  a home screen with run control in the dashboard, and programs looked up outside the project.
+- Packages: indaba (CLI, which installs the @indaba/tui dashboard), @indaba/core, @indaba/engine,
+  @indaba/runners, and the optional @indaba/server for the web view.
 - Links: https://yaotzin1.github.io/indaba/ | https://github.com/yaotzin1/indaba
 
 C. DELIVERY ASSURANCE (https://apswlabs.com/#assurance): Gridwright is built by one architect with the
