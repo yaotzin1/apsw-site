@@ -3,6 +3,7 @@ Studio: APSW Labs, AI-native architecture and turnkey engineering studio
 Principal: Piotr Solarz-Wnęk, Principal Software Architect
 Website: https://apswlabs.com (alias: https://apsw.pl)
 Contact: piotr.solarz-wnek@apsw.pl | +48 666 522 923
+Company: Piotr Solarz-Wnęk APSW | NIP (tax ID) 9730700252 | REGON 383049305
 GitHub: https://github.com/yaotzin1
 LinkedIn: https://www.linkedin.com/in/piotrsolarzwnek/
 

@@ -262,7 +262,8 @@ const APSW_TRANSLATIONS = {
       "build": "No build step. The files in the repository are the files served.",
       "col_products": "Open source",
       "col_studio": "Studio",
-      "rights": "APSW Labs · Piotr Solarz-Wnęk"
+      "rights": "APSW Labs · Piotr Solarz-Wnęk",
+      "ids": "Tax ID (NIP) 9730700252 · REGON 383049305"
     },
     "model": {
       "eyebrow": "THE ARCHITECT-WEDGE DELIVERY MODEL",
@@ -564,7 +565,8 @@ const APSW_TRANSLATIONS = {
       "build": "Bez kroku budowania. Pliki w repozytorium to pliki serwowane.",
       "col_products": "Open source",
       "col_studio": "Studio",
-      "rights": "APSW Labs · Piotr Solarz-Wnęk"
+      "rights": "APSW Labs · Piotr Solarz-Wnęk",
+      "ids": "NIP 9730700252 · REGON 383049305"
     },
     "model": {
       "eyebrow": "MODEL DOSTAWY „KLIN ARCHITEKTA”",
