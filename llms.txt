@@ -5,7 +5,7 @@
 Website: https://apswlabs.com (alias: https://apsw.pl)
 Polish version: https://apswlabs.com/pl/
 Contact: piotr.solarz-wnek@apsw.pl | +48 666 522 923
-Company: Piotr Solarz-Wnęk APSW | NIP (tax ID) 9730700252 | REGON 383049305
+Company: Piotr Solarz-Wnęk APSW | NIP (tax ID) 9730700252 | VAT ID PL9730700252 | REGON 383049305
 GitHub: https://github.com/yaotzin1
 LinkedIn: https://www.linkedin.com/in/piotrsolarzwnek/
 
