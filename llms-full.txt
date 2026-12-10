@@ -91,7 +91,7 @@ B. INDABA - https://apswlabs.com/#indaba
 Indaba is an open-source, deterministic orchestration, debate and observability engine for AI
 agents, written in TypeScript for Node 22 and newer, running on Windows, macOS and Linux. The name
 is Zulu for a gathering convened to resolve a hard matter by reaching consensus.
-- Status: preview. Newest published version 0.4.0-alpha.0 (`npx indaba@next`); the API is not
+- Status: preview. Newest published version 0.5.0-alpha.0 (`npx indaba@next`); the API is not
   stable below 1.0.
 - Deterministic pipelines: a workflow file is a DAG of steps with quality gates, filesystem guards
   and artifact handoffs; the engine, not a model, decides what runs next. Verification is plain
